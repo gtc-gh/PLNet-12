@@ -2,7 +2,7 @@
 
 # **PLNet-12: A Vision-Language Benchmark for Zero-Shot Physical Literacy Analysis Across 12 Fundamental Movements**
 
-***Published at AJCAI 2025 (AI 2025: Advances in Artificial Intelligence, LNAI 16371)***
+***Accepted to AJCAI 2025***
 
 [![Project Page](https://img.shields.io/badge/🌐%20Project-Page-blue)](https://gtc-gh.github.io/PLNet-12/)
 [![Paper](https://img.shields.io/badge/📄%20Paper-Springer-b31b1b.svg)](https://doi.org/10.1007/978-981-95-4972-6_19)
