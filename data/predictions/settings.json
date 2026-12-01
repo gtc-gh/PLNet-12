@@ -1,0 +1,202 @@
+{
+ "qwen2.5-vl-7b-instruct": {
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "fps": 2,
+  "min_pixels": "64*28*28",
+  "max_pixels": "128*28*28",
+  "prompt": "detailed",
+  "paper": "Table 3; Table 4 (row 2)",
+  "actions": [
+   "arm_span",
+   "broad_jump",
+   "explosive_pushup",
+   "high_knee",
+   "lateral_hop",
+   "lunge",
+   "plank",
+   "pushup",
+   "single_leg_stand",
+   "sit_to_reach",
+   "standing_reach",
+   "vertical_jump"
+  ],
+  "num_videos": 659
+ },
+ "qwen2.5-vl-32b-instruct-awq": {
+  "model": "Qwen/Qwen2.5-VL-32B-Instruct-AWQ",
+  "fps": 2,
+  "min_pixels": "64*28*28",
+  "max_pixels": "128*28*28",
+  "prompt": "detailed",
+  "paper": "Table 3",
+  "actions": [
+   "arm_span",
+   "broad_jump",
+   "explosive_pushup",
+   "high_knee",
+   "lateral_hop",
+   "lunge",
+   "plank",
+   "pushup",
+   "single_leg_stand",
+   "sit_to_reach",
+   "standing_reach",
+   "vertical_jump"
+  ],
+  "num_videos": 659
+ },
+ "qwen2.5-vl-7b-instruct_simple-prompt": {
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "fps": 2,
+  "min_pixels": "64*28*28",
+  "max_pixels": "128*28*28",
+  "prompt": "simple",
+  "paper": "Table 4 (row 1)",
+  "actions": [
+   "arm_span",
+   "broad_jump",
+   "explosive_pushup",
+   "high_knee",
+   "lateral_hop",
+   "lunge",
+   "plank",
+   "pushup",
+   "single_leg_stand",
+   "sit_to_reach",
+   "standing_reach",
+   "vertical_jump"
+  ],
+  "num_videos": 659
+ },
+ "qwen2.5-vl-7b-instruct_res256": {
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "fps": 2,
+  "min_pixels": "128*28*28",
+  "max_pixels": "256*28*28",
+  "prompt": "detailed",
+  "paper": "Table 4 (row 3)",
+  "actions": [
+   "arm_span",
+   "broad_jump",
+   "explosive_pushup",
+   "lateral_hop",
+   "lunge",
+   "single_leg_stand",
+   "sit_to_reach",
+   "standing_reach",
+   "vertical_jump"
+  ],
+  "num_videos": 488
+ },
+ "qwen2.5-vl-7b-instruct_4fps": {
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "fps": 4,
+  "min_pixels": "64*28*28",
+  "max_pixels": "128*28*28",
+  "prompt": "detailed",
+  "paper": "Table 4 (row 4)",
+  "actions": [
+   "arm_span",
+   "broad_jump",
+   "explosive_pushup",
+   "lateral_hop",
+   "lunge",
+   "single_leg_stand",
+   "sit_to_reach",
+   "standing_reach",
+   "vertical_jump"
+  ],
+  "num_videos": 488
+ },
+ "qwen2.5-vl-7b-instruct_8fps": {
+  "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+  "fps": 8,
+  "min_pixels": "64*28*28",
+  "max_pixels": "128*28*28",
+  "prompt": "detailed",
+  "paper": "Table 4 (row 5)",
+  "actions": [
+   "arm_span",
+   "broad_jump",
+   "explosive_pushup",
+   "high_knee",
+   "lateral_hop",
+   "lunge",
+   "pushup",
+   "single_leg_stand",
+   "sit_to_reach",
+   "standing_reach",
+   "vertical_jump"
+  ],
+  "num_videos": 618
+ },
+ "qwen2.5-vl-3b-instruct": {
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "fps": 2,
+  "min_pixels": "64*28*28",
+  "max_pixels": "128*28*28",
+  "prompt": "detailed",
+  "paper": "not reported (additional baseline)",
+  "actions": [
+   "arm_span",
+   "broad_jump",
+   "explosive_pushup",
+   "high_knee",
+   "lateral_hop",
+   "lunge",
+   "plank",
+   "pushup",
+   "single_leg_stand",
+   "sit_to_reach",
+   "standing_reach",
+   "vertical_jump"
+  ],
+  "num_videos": 659
+ },
+ "qwen2-vl-7b-instruct": {
+  "model": "Qwen/Qwen2-VL-7B-Instruct",
+  "fps": 2,
+  "min_pixels": "64*28*28",
+  "max_pixels": "128*28*28",
+  "prompt": "detailed",
+  "paper": "not reported (additional baseline)",
+  "actions": [
+   "arm_span",
+   "broad_jump",
+   "explosive_pushup",
+   "high_knee",
+   "lateral_hop",
+   "lunge",
+   "plank",
+   "pushup",
+   "single_leg_stand",
+   "sit_to_reach",
+   "standing_reach",
+   "vertical_jump"
+  ],
+  "num_videos": 659
+ },
+ "qwen2-vl-2b-instruct": {
+  "model": "Qwen/Qwen2-VL-2B-Instruct",
+  "fps": 2,
+  "min_pixels": "64*28*28",
+  "max_pixels": "128*28*28",
+  "prompt": "detailed",
+  "paper": "not reported (additional baseline)",
+  "actions": [
+   "arm_span",
+   "broad_jump",
+   "explosive_pushup",
+   "high_knee",
+   "lateral_hop",
+   "lunge",
+   "plank",
+   "pushup",
+   "single_leg_stand",
+   "sit_to_reach",
+   "standing_reach",
+   "vertical_jump"
+  ],
+  "num_videos": 659
+ }
+}

@@ -59,19 +59,21 @@ PLNet-12 contains real-life videos of ordinary participants of different age gro
 
 | Action | #Videos (paper) | #Videos (benchmark) | Avg. length (s) | Measurement | Unit |
 |---|:---:|:---:|:---:|---|:---:|
-| Arm Span | 41 | 39 | 7.89 | Distance: fingertip to fingertip | cm |
-| Broad Jump | 58 | 56 | 7.42 | Displacement: horizontal jump distance | cm |
-| Explosive Push Up | 52 | 43 | 15.72 | Displacement: vertical rise of the shoulders | cm |
-| High Knee | 56 | 53 | 92.64 | Repetition count | reps |
-| Lateral Hop | 44 | 44 | 22.79 | Repetition count | reps |
-| Lunge | 60 | 60 | 56.47 | Repetition count | reps |
-| Plank | 49 | 41 | 127.15 | Duration of the hold | s |
-| Push Up | 82 | 77 | 53.23 | Repetition count | reps |
-| Single Leg Stand | 56 | 52 | 51.64 | Duration of the balance | s |
-| Sit to Reach | 30 | 30 | 8.27 | Displacement: fingertip beyond the toes (negative if short) | cm |
-| Standing Reach | 28 | 28 | 6.50 | Distance: foot to fingertip | cm |
-| Vertical Jump | 145 | 136 | 6.97 | Displacement: jump height | cm |
+| Arm Span | 41 | 39 | 7.70 | Distance: fingertip to fingertip | cm |
+| Broad Jump | 58 | 56 | 7.22 | Displacement: horizontal jump distance | cm |
+| Explosive Push Up | 52 | 43 | 15.52 | Displacement: vertical rise of the shoulders | cm |
+| High Knee | 56 | 53 | 92.43 | Repetition count | reps |
+| Lateral Hop | 44 | 44 | 22.59 | Repetition count | reps |
+| Lunge | 60 | 60 | 56.27 | Repetition count | reps |
+| Plank | 49 | 41 | 126.95 | Duration of the hold | s |
+| Push Up | 82 | 77 | 53.03 | Repetition count | reps |
+| Single Leg Stand | 56 | 52 | 51.44 | Duration of the balance | s |
+| Sit to Reach | 30 | 30 | 8.07 | Displacement: fingertip beyond the toes (negative if short) | cm |
+| Standing Reach | 28 | 28 | 6.31 | Distance: foot to fingertip | cm |
+| Vertical Jump | 145 | 136 | 6.67 | Displacement: jump height | cm |
 | **Total** | **701** | **659** | | | |
+
+Average lengths are computed from the native videos; Table 5 of the paper measured the 8 FPS re-encoded copies used for VLM inference, which are about 0.2 s longer.
 
 Every video is evaluated on two zero-shot tasks:
 
@@ -139,11 +141,11 @@ conda activate plnet12
 pip install -r requirements.txt
 ```
 
-The annotations and the archived predictions are already included in `data/`, so the evaluation works right after installation. For VLM inference, additionally run `pip install -r requirements-vlm.txt` (tested with PyTorch 2.5 and Transformers 4.51).
+The annotations and the archived predictions are already included in `data/`, so the evaluation works right after installation. For VLM inference, additionally run `pip install -r requirements-vlm.txt` (tested with PyTorch 2.4, Transformers 4.51, qwen-vl-utils with decord, and flash-attn 2.6).
 
 ### 2. Download the Skeletons
 
-The skeletons (~0.6 GB) are hosted on [Hugging Face](https://huggingface.co/datasets/gtc-hf/PLNet-12). The dataset is gated: request access on the dataset page and log in with `hf auth login` first.
+The skeletons (659 files, 0.63 GB) are hosted on [Hugging Face](https://huggingface.co/datasets/gtc-hf/PLNet-12). The dataset is gated: request access on the dataset page and log in with `hf auth login` first.
 
 ```bash
 python scripts/download_data.py                           # annotations, predictions and skeletons
@@ -164,6 +166,9 @@ python scripts/download_data.py --actions plank lunge     # skeletons of selecte
 | `start_sec`, `end_sec` | The same span in seconds |
 | `task`, `value`, `unit` | Measurement task (`distance`, `displacement`, `repetition_count`, `duration`), ground-truth value and unit |
 | `skeleton` | Relative path of the skeleton file |
+
+> [!NOTE]
+> Seventeen videos have a measurement of 0 (4 Lateral Hop, 4 Push Up, 9 Single Leg Stand); they are kept in the MAE, as in the paper. For two videos (`arm_span_021`, `single_leg_stand_007`) the annotated `end_frame` lies slightly past the last decoded frame; slicing the skeleton arrays clips it automatically.
 
 **Skeletons** (`data/skeletons/<action>/<video_id>.npz`, one file per video, every frame at the native frame rate, so `start_frame` / `end_frame` index them directly):
 
@@ -238,6 +243,9 @@ python evaluation/evaluate.py results/qwen2.5-vl-7b-instruct.csv
 ```
 
 Since the raw videos are not public, this script documents the protocol and can be applied to your own videos (layout `<VIDEO_DIR>/<action>/<video_id>.mp4`). In the paper, the videos were re-encoded to 8 FPS MP4 before being sampled by `qwen-vl-utils`, and all experiments ran on two NVIDIA RTX 4090 GPUs.
+
+> [!NOTE]
+> Greedy decoding with bf16 and FlashAttention is not bit-exact across runs, GPUs and library versions, so re-running a setting can change a few predicted boundaries (the measurement answers are usually identical). To reproduce the numbers of the paper, evaluate the archived predictions in `data/predictions/`.
 
 ### 4. Skeleton Extraction
 

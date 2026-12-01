@@ -5,5 +5,5 @@ torchvision
 transformers>=4.49
 accelerate
 qwen-vl-utils[decord]>=0.0.8
-# flash-attn            # optional, used in the paper (--attn_implementation flash_attention_2)
+flash-attn>=2.6         # used in the paper; drop it and pass --attn_implementation sdpa if it does not build
 # autoawq               # only for Qwen/Qwen2.5-VL-32B-Instruct-AWQ

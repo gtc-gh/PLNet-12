@@ -1,0 +1,660 @@
+video_id,action,pred_action,pred_start_frame,pred_end_frame,pred_value
+arm_span_001,arm_span,arm span,73.8,273.6,180.0
+arm_span_002,arm_span,arm span,73.8,273.6,180.0
+arm_span_003,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_004,arm_span,lateral hop,36.9,103.5,180.0
+arm_span_005,arm_span,arm span,36.9,136.79999999999998,180.0
+arm_span_006,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_007,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_008,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_009,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_010,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_011,arm_span,lateral hop,36.9,103.5,180.0
+arm_span_012,arm_span,arm span,35.67,132.23999999999998,180.0
+arm_span_013,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_014,arm_span,arm span,35.67,132.23999999999998,180.0
+arm_span_015,arm_span,arm span,35.67,132.23999999999998,180.0
+arm_span_016,arm_span,lateral hop,35.67,132.23999999999998,180.0
+arm_span_017,arm_span,arm span,29.52,109.44,180.0
+arm_span_018,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_019,arm_span,arm span,29.52,109.44,180.0
+arm_span_020,arm_span,arm span,36.9,136.79999999999998,180.0
+arm_span_021,arm_span,lateral hop,29.52,109.44,180.0
+arm_span_022,arm_span,arm span,29.52,109.44,180.0
+arm_span_023,arm_span,arm span,36.9,136.79999999999998,180.0
+arm_span_024,arm_span,arm span,36.9,136.79999999999998,180.0
+arm_span_025,arm_span,arm span,36.9,136.79999999999998,180.0
+arm_span_026,arm_span,arm span,36.9,136.79999999999998,180.0
+arm_span_027,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_028,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_029,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_030,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_031,arm_span,arm span,36.9,136.79999999999998,180.0
+arm_span_032,arm_span,arm span,36.9,136.79999999999998,180.0
+arm_span_033,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_034,arm_span,arm span,36.9,136.79999999999998,180.0
+arm_span_035,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_036,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_037,arm_span,arm span,36.9,136.79999999999998,180.0
+arm_span_038,arm_span,lateral hop,36.9,136.79999999999998,180.0
+arm_span_039,arm_span,lateral hop,36.9,136.79999999999998,180.0
+broad_jump_001,broad_jump,broad jump,0.0,60.0,12.3
+broad_jump_002,broad_jump,lunge,73.8,273.6,12.3
+broad_jump_003,broad_jump,broad jump,0.0,7.25,10.0
+broad_jump_004,broad_jump,lateral hop,35.67,132.23999999999998,12.3
+broad_jump_005,broad_jump,explosive push up,36.9,136.79999999999998,12.3
+broad_jump_006,broad_jump,broad jump,0.0,29.0,12.3
+broad_jump_007,broad_jump,broad jump,0.0,29.0,12.3
+broad_jump_008,broad_jump,broad jump,35.67,132.23999999999998,12.3
+broad_jump_009,broad_jump,lateral hop,36.9,103.5,12.3
+broad_jump_010,broad_jump,lateral hop,36.9,103.5,12.3
+broad_jump_011,broad_jump,explosive push up,36.9,136.79999999999998,12.3
+broad_jump_012,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_013,broad_jump,broad jump,0.0,30.0,12.3
+broad_jump_014,broad_jump,broad jump,0.0,30.0,12.3
+broad_jump_015,broad_jump,explosive push up,36.9,136.79999999999998,12.3
+broad_jump_016,broad_jump,explosive push up,36.9,136.79999999999998,12.3
+broad_jump_017,broad_jump,explosive push up,36.9,136.79999999999998,12.3
+broad_jump_018,broad_jump,lateral hop,36.9,106.8,12.3
+broad_jump_019,broad_jump,explosive push up,36.9,136.79999999999998,12.3
+broad_jump_020,broad_jump,broad jump,36.9,136.79999999999998,12.3
+broad_jump_021,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_022,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_023,broad_jump,broad jump,36.9,136.79999999999998,12.3
+broad_jump_024,broad_jump,broad jump,36.9,136.79999999999998,12.3
+broad_jump_025,broad_jump,push up,36.9,136.79999999999998,12.3
+broad_jump_026,broad_jump,explosive push up,36.9,136.79999999999998,12.3
+broad_jump_027,broad_jump,explosive push up,36.9,136.79999999999998,12.3
+broad_jump_028,broad_jump,broad jump,29.52,109.44,12.3
+broad_jump_029,broad_jump,push up,70.19999999999999,136.79999999999998,12.3
+broad_jump_030,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_031,broad_jump,broad jump,30.75,114.0,12.3
+broad_jump_032,broad_jump,lunge,36.9,136.79999999999998,12.3
+broad_jump_033,broad_jump,lateral hop,29.52,109.44,12.3
+broad_jump_034,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_035,broad_jump,broad jump,29.52,109.44,12.3
+broad_jump_036,broad_jump,broad jump,29.52,109.44,12.3
+broad_jump_037,broad_jump,explosive push up,36.9,136.79999999999998,12.3
+broad_jump_038,broad_jump,broad jump,36.9,136.79999999999998,12.3
+broad_jump_039,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_040,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_041,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_042,broad_jump,explosive push up,36.9,136.79999999999998,12.3
+broad_jump_043,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_044,broad_jump,explosive push up,36.9,136.79999999999998,12.3
+broad_jump_045,broad_jump,explosive push up,36.9,136.79999999999998,12.3
+broad_jump_046,broad_jump,broad jump,0.0,30.0,12.3
+broad_jump_047,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_048,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_049,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_050,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_051,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_052,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_053,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_054,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+broad_jump_055,broad_jump,lateral hop,36.9,106.8,12.3
+broad_jump_056,broad_jump,lateral hop,36.9,136.79999999999998,12.3
+explosive_pushup_001,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_002,explosive_pushup,explosive push up,72.57,269.04,12.3
+explosive_pushup_003,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_004,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_005,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_006,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_007,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_008,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_009,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_010,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_011,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_012,explosive_pushup,explosive push up,72.57,269.04,12.3
+explosive_pushup_013,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_014,explosive_pushup,explosive push up,72.57,269.04,12.3
+explosive_pushup_015,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_016,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_017,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_018,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_019,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_020,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_021,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_022,explosive_pushup,explosive push up,36.9,136.79999999999998,10.0
+explosive_pushup_023,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_024,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_025,explosive_pushup,explosive push up,36.9,136.79999999999998,100.0
+explosive_pushup_026,explosive_pushup,explosive push up,29.52,109.44,12.3
+explosive_pushup_027,explosive_pushup,explosive push up,36.9,136.79999999999998,10.0
+explosive_pushup_028,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_029,explosive_pushup,explosive push up,35.67,132.23999999999998,100.0
+explosive_pushup_030,explosive_pushup,explosive push up,35.67,132.23999999999998,12.3
+explosive_pushup_031,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_032,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_033,explosive_pushup,explosive push up,36.9,136.79999999999998,100.0
+explosive_pushup_034,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_035,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_036,explosive_pushup,explosive push up,36.9,136.79999999999998,100.0
+explosive_pushup_037,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_038,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_039,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_040,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_041,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_042,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+explosive_pushup_043,explosive_pushup,explosive push up,36.9,136.79999999999998,12.3
+high_knee_001,high_knee,lateral hop,35.67,132.23999999999998,10.0
+high_knee_002,high_knee,lateral hop,35.67,132.23999999999998,20.0
+high_knee_003,high_knee,high knee,35.67,132.23999999999998,10.0
+high_knee_004,high_knee,high knee,35.67,132.23999999999998,10.0
+high_knee_005,high_knee,lateral hop,73.8,273.6,10.0
+high_knee_006,high_knee,lateral hop,35.67,132.23999999999998,10.0
+high_knee_007,high_knee,lateral hop,35.67,132.23999999999998,10.0
+high_knee_008,high_knee,high knee,35.67,132.23999999999998,10.0
+high_knee_009,high_knee,lateral hop,72.57,269.04,10.0
+high_knee_010,high_knee,lateral hop,72.57,269.04,10.0
+high_knee_011,high_knee,high knee,72.57,269.04,20.0
+high_knee_012,high_knee,lateral hop,72.57,269.04,20.0
+high_knee_013,high_knee,lateral hop,35.67,132.23999999999998,20.0
+high_knee_014,high_knee,high knee,35.67,132.23999999999998,20.0
+high_knee_015,high_knee,lateral hop,35.67,132.23999999999998,20.0
+high_knee_016,high_knee,broad jump,35.67,132.23999999999998,20.0
+high_knee_017,high_knee,lateral hop,35.67,132.23999999999998,10.0
+high_knee_018,high_knee,lateral hop,35.67,132.23999999999998,20.0
+high_knee_019,high_knee,lateral hop,36.9,136.79999999999998,20.0
+high_knee_020,high_knee,lateral hop,35.67,132.23999999999998,10.0
+high_knee_021,high_knee,lateral hop,72.57,269.04,10.0
+high_knee_022,high_knee,lateral hop,35.67,132.23999999999998,10.0
+high_knee_023,high_knee,lateral hop,35.67,132.23999999999998,20.0
+high_knee_024,high_knee,lateral hop,35.67,132.23999999999998,20.0
+high_knee_025,high_knee,high knee,35.67,132.23999999999998,10.0
+high_knee_026,high_knee,lateral hop,35.67,132.23999999999998,20.0
+high_knee_027,high_knee,high knee,35.67,132.23999999999998,10.0
+high_knee_028,high_knee,lateral hop,0.0,29.0,15.0
+high_knee_029,high_knee,lateral hop,35.67,132.23999999999998,20.0
+high_knee_030,high_knee,lateral hop,35.67,132.23999999999998,10.0
+high_knee_031,high_knee,lateral hop,0.0,15.0,10.0
+high_knee_032,high_knee,lateral hop,36.9,136.79999999999998,10.0
+high_knee_033,high_knee,lateral hop,0.0,15.0,10.0
+high_knee_034,high_knee,lateral hop,36.9,136.79999999999998,10.0
+high_knee_035,high_knee,lateral hop,0.0,30.0,10.0
+high_knee_036,high_knee,lateral hop,0.0,15.0,10.0
+high_knee_037,high_knee,lateral hop,35.67,132.23999999999998,20.0
+high_knee_038,high_knee,lateral hop,36.9,136.79999999999998,10.0
+high_knee_039,high_knee,high knee,29.52,109.44,10.0
+high_knee_040,high_knee,lateral hop,29.52,109.44,10.0
+high_knee_041,high_knee,lateral hop,36.9,136.79999999999998,10.0
+high_knee_042,high_knee,lateral hop,36.9,136.79999999999998,10.0
+high_knee_043,high_knee,high knee,36.9,136.79999999999998,10.0
+high_knee_044,high_knee,lateral hop,0.0,15.0,10.0
+high_knee_045,high_knee,high knee,36.9,136.79999999999998,1.0
+high_knee_046,high_knee,high knee,36.9,136.79999999999998,10.0
+high_knee_047,high_knee,lateral hop,36.9,136.79999999999998,10.0
+high_knee_048,high_knee,high knee,36.9,136.79999999999998,10.0
+high_knee_049,high_knee,high knee,36.9,136.79999999999998,10.0
+high_knee_050,high_knee,lunge,36.9,136.79999999999998,10.0
+high_knee_051,high_knee,lateral hop,36.9,136.79999999999998,10.0
+high_knee_052,high_knee,lateral hop,36.9,136.79999999999998,10.0
+high_knee_053,high_knee,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_001,lateral_hop,lateral hop,72.57,269.04,10.0
+lateral_hop_002,lateral_hop,lateral hop,72.57,269.04,10.0
+lateral_hop_003,lateral_hop,lateral hop,0.0,29.0,15.0
+lateral_hop_004,lateral_hop,lateral hop,35.67,132.23999999999998,10.0
+lateral_hop_005,lateral_hop,lateral hop,35.67,132.23999999999998,25.0
+lateral_hop_006,lateral_hop,lateral hop,35.67,132.23999999999998,10.0
+lateral_hop_007,lateral_hop,single leg stand,36.9,136.79999999999998,10.0
+lateral_hop_008,lateral_hop,lunge,36.9,106.8,10.0
+lateral_hop_009,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_010,lateral_hop,single leg stand,36.9,136.79999999999998,15.0
+lateral_hop_011,lateral_hop,lateral hop,36.9,136.79999999999998,15.0
+lateral_hop_012,lateral_hop,lateral hop,36.9,106.8,10.0
+lateral_hop_013,lateral_hop,lunge,36.9,136.79999999999998,10.0
+lateral_hop_014,lateral_hop,lateral hop,0.0,15.0,10.0
+lateral_hop_015,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_016,lateral_hop,broad jump,36.9,136.79999999999998,10.0
+lateral_hop_017,lateral_hop,lateral hop,29.52,109.44,10.0
+lateral_hop_018,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_019,lateral_hop,lateral hop,0.0,14.5,10.0
+lateral_hop_020,lateral_hop,lateral hop,0.0,14.5,10.0
+lateral_hop_021,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_022,lateral_hop,lateral hop,0.0,15.0,15.0
+lateral_hop_023,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_024,lateral_hop,lunge,36.9,136.79999999999998,10.0
+lateral_hop_025,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_026,lateral_hop,high knee,36.9,136.79999999999998,10.0
+lateral_hop_027,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_028,lateral_hop,high knee,36.9,136.79999999999998,10.0
+lateral_hop_029,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_030,lateral_hop,high knee,36.9,136.79999999999998,10.0
+lateral_hop_031,lateral_hop,high knee,36.9,136.79999999999998,10.0
+lateral_hop_032,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_033,lateral_hop,high knee,36.9,136.79999999999998,10.0
+lateral_hop_034,lateral_hop,lunge,36.9,136.79999999999998,10.0
+lateral_hop_035,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_036,lateral_hop,lunge,36.9,136.79999999999998,10.0
+lateral_hop_037,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_038,lateral_hop,lunge,36.9,136.79999999999998,10.0
+lateral_hop_039,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_040,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_041,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_042,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_043,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lateral_hop_044,lateral_hop,lateral hop,36.9,136.79999999999998,10.0
+lunge_001,lunge,lunge,35.67,132.23999999999998,10.0
+lunge_002,lunge,lunge,35.67,132.23999999999998,15.0
+lunge_003,lunge,lunge,35.67,132.23999999999998,15.0
+lunge_004,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_005,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_006,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_007,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_008,lunge,lunge,35.67,132.23999999999998,15.0
+lunge_009,lunge,lunge,35.67,132.23999999999998,15.0
+lunge_010,lunge,lunge,35.67,132.23999999999998,10.0
+lunge_011,lunge,explosive push up,35.67,132.23999999999998,20.0
+lunge_012,lunge,lunge,35.67,132.23999999999998,20.0
+lunge_013,lunge,lunge,35.67,132.23999999999998,15.0
+lunge_014,lunge,lunge,35.67,132.23999999999998,10.0
+lunge_015,lunge,lunge,35.67,132.23999999999998,15.0
+lunge_016,lunge,lunge,35.67,132.23999999999998,15.0
+lunge_017,lunge,lunge,35.67,132.23999999999998,10.0
+lunge_018,lunge,lunge,35.67,132.23999999999998,10.0
+lunge_019,lunge,lunge,72.57,269.04,10.0
+lunge_020,lunge,lunge,72.57,269.04,10.0
+lunge_021,lunge,lunge,72.57,269.04,20.0
+lunge_022,lunge,lunge,72.57,269.04,20.0
+lunge_023,lunge,lunge,72.57,269.04,10.0
+lunge_024,lunge,lunge,72.57,269.04,10.0
+lunge_025,lunge,lunge,72.57,269.04,20.0
+lunge_026,lunge,lunge,72.57,269.04,20.0
+lunge_027,lunge,lunge,35.67,132.23999999999998,10.0
+lunge_028,lunge,lunge,35.67,132.23999999999998,10.0
+lunge_029,lunge,lunge,35.67,132.23999999999998,20.0
+lunge_030,lunge,lunge,35.67,132.23999999999998,20.0
+lunge_031,lunge,lunge,35.67,132.23999999999998,10.0
+lunge_032,lunge,lunge,35.67,132.23999999999998,10.0
+lunge_033,lunge,lunge,35.67,132.23999999999998,10.0
+lunge_034,lunge,lunge,35.67,132.23999999999998,15.0
+lunge_035,lunge,explosive push up,35.67,132.23999999999998,20.0
+lunge_036,lunge,lunge,35.67,132.23999999999998,20.0
+lunge_037,lunge,lunge,35.67,132.23999999999998,20.0
+lunge_038,lunge,lunge,35.67,132.23999999999998,10.0
+lunge_039,lunge,lunge,36.9,136.79999999999998,15.0
+lunge_040,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_041,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_042,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_043,lunge,lunge,36.9,136.79999999999998,15.0
+lunge_044,lunge,lunge,35.67,132.23999999999998,15.0
+lunge_045,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_046,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_047,lunge,lunge,29.52,109.44,10.0
+lunge_048,lunge,lunge,35.67,132.23999999999998,15.0
+lunge_049,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_050,lunge,lunge,36.9,106.8,10.0
+lunge_051,lunge,lunge,36.9,136.79999999999998,15.0
+lunge_052,lunge,lunge,36.9,136.79999999999998,15.0
+lunge_053,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_054,lunge,lunge,36.9,106.8,15.0
+lunge_055,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_056,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_057,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_058,lunge,lunge,36.9,136.79999999999998,10.0
+lunge_059,lunge,lunge,36.9,136.79999999999998,15.0
+lunge_060,lunge,lunge,36.9,136.79999999999998,10.0
+plank_001,plank,plank,35.67,132.23999999999998,12.3
+plank_002,plank,plank,30.0,90.0,12.3
+plank_003,plank,explosive push up,35.67,132.23999999999998,12.3
+plank_004,plank,explosive push up,35.67,132.23999999999998,12.3
+plank_005,plank,plank,29.0,87.0,12.3
+plank_006,plank,plank,29.0,87.0,12.3
+plank_007,plank,plank,35.67,132.23999999999998,12.3
+plank_008,plank,explosive push up,72.57,269.04,12.3
+plank_009,plank,plank,59.0,177.0,12.3
+plank_010,plank,plank,29.0,116.0,12.3
+plank_011,plank,plank,0.0,6.6,12.3
+plank_012,plank,plank,29.0,87.0,12.3
+plank_013,plank,plank,29.0,87.0,12.3
+plank_014,plank,plank,29.0,58.0,12.3
+plank_015,plank,plank,59.0,177.0,12.3
+plank_016,plank,explosive push up,72.57,269.04,12.3
+plank_017,plank,plank,29.0,87.0,12.3
+plank_018,plank,plank,35.67,132.23999999999998,12.3
+plank_019,plank,plank,35.67,132.23999999999998,10.7
+plank_020,plank,plank,36.9,136.79999999999998,10.5
+plank_021,plank,plank,36.9,136.79999999999998,10.5
+plank_022,plank,plank,36.9,136.79999999999998,10.7
+plank_023,plank,plank,36.9,136.79999999999998,10.2
+plank_024,plank,plank,0.0,7.5,12.0
+plank_025,plank,plank,0.0,6.9,12.0
+plank_026,plank,plank,0.0,6.67,12.0
+plank_027,plank,plank,36.9,136.79999999999998,10.7
+plank_028,plank,plank,0.0,3.19,12.0
+plank_029,plank,plank,0.0,3.19,10.7
+plank_030,plank,plank,36.9,136.79999999999998,10.2
+plank_031,plank,explosive push up,36.9,136.79999999999998,10.0
+plank_032,plank,plank,36.9,136.79999999999998,10.7
+plank_033,plank,plank,0.0,3.3,12.0
+plank_034,plank,plank,0.0,30.0,10.5
+plank_035,plank,plank,36.9,136.79999999999998,10.7
+plank_036,plank,plank,0.0,7.5,10.7
+plank_037,plank,plank,36.9,136.79999999999998,10.7
+plank_038,plank,plank,0.0,3.3,12.0
+plank_039,plank,plank,36.9,136.79999999999998,10.2
+plank_040,plank,plank,36.9,136.79999999999998,10.7
+plank_041,plank,plank,36.9,136.79999999999998,12.3
+pushup_001,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_002,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_003,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_004,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_005,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_006,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_007,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_008,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_009,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_010,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_011,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_012,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_013,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_014,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_015,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_016,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_017,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_018,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_019,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_020,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_021,pushup,explosive push up,35.67,132.23999999999998,10.0
+pushup_022,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_023,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_024,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_025,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_026,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_027,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_028,pushup,explosive push up,72.57,269.04,15.0
+pushup_029,pushup,explosive push up,35.67,132.23999999999998,10.0
+pushup_030,pushup,explosive push up,35.67,132.23999999999998,10.0
+pushup_031,pushup,explosive push up,35.67,132.23999999999998,10.0
+pushup_032,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_033,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_034,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_035,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_036,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_037,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_038,pushup,explosive push up,35.67,132.23999999999998,10.0
+pushup_039,pushup,explosive push up,72.57,269.04,15.0
+pushup_040,pushup,explosive push up,72.57,269.04,15.0
+pushup_041,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_042,pushup,explosive push up,73.8,273.6,15.0
+pushup_043,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_044,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_045,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_046,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_047,pushup,explosive push up,72.57,269.04,15.0
+pushup_048,pushup,explosive push up,35.67,132.23999999999998,10.0
+pushup_049,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_050,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_051,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_052,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_053,pushup,explosive push up,36.9,136.79999999999998,10.0
+pushup_054,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_055,pushup,explosive push up,36.9,136.79999999999998,10.0
+pushup_056,pushup,explosive push up,36.9,136.79999999999998,10.0
+pushup_057,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_058,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_059,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_060,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_061,pushup,explosive push up,29.52,109.44,15.0
+pushup_062,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_063,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_064,pushup,explosive push up,35.67,132.23999999999998,15.0
+pushup_065,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_066,pushup,explosive push up,29.52,109.44,15.0
+pushup_067,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_068,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_069,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_070,pushup,explosive push up,36.9,136.79999999999998,20.0
+pushup_071,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_072,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_073,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_074,pushup,explosive push up,36.9,136.79999999999998,10.0
+pushup_075,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_076,pushup,explosive push up,36.9,136.79999999999998,15.0
+pushup_077,pushup,explosive push up,36.9,136.79999999999998,10.0
+single_leg_stand_001,single_leg_stand,lunge,35.67,132.23999999999998,1.0
+single_leg_stand_002,single_leg_stand,lunge,35.67,132.23999999999998,10.0
+single_leg_stand_003,single_leg_stand,lunge,29.0,87.0,1.0
+single_leg_stand_004,single_leg_stand,lateral hop,0.0,7.25,12.3
+single_leg_stand_005,single_leg_stand,lunge,35.67,132.23999999999998,1.0
+single_leg_stand_006,single_leg_stand,lateral hop,36.9,106.8,12.3
+single_leg_stand_007,single_leg_stand,single leg stand,36.9,136.79999999999998,10.7
+single_leg_stand_008,single_leg_stand,lateral hop,0.0,15.0,1.0
+single_leg_stand_009,single_leg_stand,lateral hop,36.9,136.79999999999998,1.0
+single_leg_stand_010,single_leg_stand,lateral hop,36.9,136.79999999999998,12.3
+single_leg_stand_011,single_leg_stand,lateral hop,0.0,15.0,10.0
+single_leg_stand_012,single_leg_stand,lateral hop,0.0,15.0,10.0
+single_leg_stand_013,single_leg_stand,lateral hop,36.9,136.79999999999998,12.3
+single_leg_stand_014,single_leg_stand,lateral hop,36.9,136.79999999999998,10.2
+single_leg_stand_015,single_leg_stand,lateral hop,36.9,136.79999999999998,10.7
+single_leg_stand_016,single_leg_stand,lateral hop,36.9,136.79999999999998,10.2
+single_leg_stand_017,single_leg_stand,lateral hop,36.9,136.79999999999998,10.2
+single_leg_stand_018,single_leg_stand,lunge,36.9,136.79999999999998,10.0
+single_leg_stand_019,single_leg_stand,lunge,36.9,136.79999999999998,1.0
+single_leg_stand_020,single_leg_stand,lunge,36.9,136.79999999999998,10.2
+single_leg_stand_021,single_leg_stand,lunge,36.9,136.79999999999998,10.2
+single_leg_stand_022,single_leg_stand,lunge,35.67,132.23999999999998,12.3
+single_leg_stand_023,single_leg_stand,lateral hop,0.0,3.84,10.7
+single_leg_stand_024,single_leg_stand,lunge,36.9,136.79999999999998,10.2
+single_leg_stand_025,single_leg_stand,lunge,29.52,109.44,10.2
+single_leg_stand_026,single_leg_stand,lateral hop,35.67,132.23999999999998,10.2
+single_leg_stand_027,single_leg_stand,lateral hop,29.52,109.44,10.7
+single_leg_stand_028,single_leg_stand,lunge,29.52,109.44,10.2
+single_leg_stand_029,single_leg_stand,lateral hop,36.9,136.79999999999998,10.2
+single_leg_stand_030,single_leg_stand,lateral hop,0.0,4.8,10.7
+single_leg_stand_031,single_leg_stand,lunge,36.9,136.79999999999998,10.7
+single_leg_stand_032,single_leg_stand,lateral hop,0.0,7.5,10.2
+single_leg_stand_033,single_leg_stand,lateral hop,30.0,90.0,10.7
+single_leg_stand_034,single_leg_stand,lateral hop,0.0,3.3,10.7
+single_leg_stand_035,single_leg_stand,arm span,36.9,136.79999999999998,10.2
+single_leg_stand_036,single_leg_stand,lunge,36.9,136.79999999999998,10.2
+single_leg_stand_037,single_leg_stand,lunge,36.9,136.79999999999998,10.7
+single_leg_stand_038,single_leg_stand,lateral hop,0.0,4.8,10.7
+single_leg_stand_039,single_leg_stand,lunge,36.9,136.79999999999998,10.0
+single_leg_stand_040,single_leg_stand,push up,30.0,90.0,1.0
+single_leg_stand_041,single_leg_stand,lunge,36.9,136.79999999999998,10.7
+single_leg_stand_042,single_leg_stand,lateral hop,0.0,4.8,10.2
+single_leg_stand_043,single_leg_stand,lateral hop,0.0,4.8,10.2
+single_leg_stand_044,single_leg_stand,lunge,36.9,136.79999999999998,10.7
+single_leg_stand_045,single_leg_stand,lunge,36.9,136.79999999999998,12.0
+single_leg_stand_046,single_leg_stand,lateral hop,36.9,136.79999999999998,10.7
+single_leg_stand_047,single_leg_stand,lunge,36.9,136.79999999999998,10.2
+single_leg_stand_048,single_leg_stand,lunge,36.9,136.79999999999998,10.2
+single_leg_stand_049,single_leg_stand,lunge,36.9,136.79999999999998,10.2
+single_leg_stand_050,single_leg_stand,lateral hop,36.9,136.79999999999998,10.0
+single_leg_stand_051,single_leg_stand,lunge,36.9,136.79999999999998,10.7
+single_leg_stand_052,single_leg_stand,lateral hop,0.0,15.0,1.0
+sit_to_reach_001,sit_to_reach,sit to reach,29.0,159.5,12.3
+sit_to_reach_002,sit_to_reach,lunge,29.0,159.5,1.0
+sit_to_reach_003,sit_to_reach,lunge,29.0,159.5,12.3
+sit_to_reach_004,sit_to_reach,explosive push up,34.8,159.5,12.3
+sit_to_reach_005,sit_to_reach,sit to reach,30.0,165.0,12.3
+sit_to_reach_006,sit_to_reach,sit to reach,30.0,165.0,12.3
+sit_to_reach_007,sit_to_reach,lunge,30.0,165.0,12.3
+sit_to_reach_008,sit_to_reach,sit to reach,30.0,165.0,12.3
+sit_to_reach_009,sit_to_reach,push up,36.0,165.0,12.3
+sit_to_reach_010,sit_to_reach,lunge,30.0,165.0,12.3
+sit_to_reach_011,sit_to_reach,lateral hop,30.0,165.0,12.3
+sit_to_reach_012,sit_to_reach,sit to reach,30.0,165.0,12.3
+sit_to_reach_013,sit_to_reach,lateral hop,30.0,165.0,12.3
+sit_to_reach_014,sit_to_reach,lunge,30.0,165.0,12.3
+sit_to_reach_015,sit_to_reach,lunge,30.0,165.0,12.3
+sit_to_reach_016,sit_to_reach,lunge,30.0,165.0,12.3
+sit_to_reach_017,sit_to_reach,lunge,30.0,165.0,12.3
+sit_to_reach_018,sit_to_reach,lunge,30.0,165.0,12.3
+sit_to_reach_019,sit_to_reach,lunge,30.0,165.0,12.3
+sit_to_reach_020,sit_to_reach,lunge,30.0,165.0,12.3
+sit_to_reach_021,sit_to_reach,lunge,30.0,165.0,12.3
+sit_to_reach_022,sit_to_reach,lateral hop,36.9,136.79999999999998,12.3
+sit_to_reach_023,sit_to_reach,lateral hop,36.9,136.79999999999998,12.3
+sit_to_reach_024,sit_to_reach,sit to reach,36.9,136.79999999999998,12.3
+sit_to_reach_025,sit_to_reach,sit to reach,36.9,136.79999999999998,12.3
+sit_to_reach_026,sit_to_reach,sit to reach,36.9,136.79999999999998,12.3
+sit_to_reach_027,sit_to_reach,sit to reach,36.9,136.79999999999998,12.3
+sit_to_reach_028,sit_to_reach,sit to reach,36.9,136.79999999999998,12.3
+sit_to_reach_029,sit_to_reach,sit to reach,36.9,136.79999999999998,12.3
+sit_to_reach_030,sit_to_reach,lateral hop,36.9,103.5,12.3
+standing_reach_001,standing_reach,lateral hop,60.0,120.0,180.0
+standing_reach_002,standing_reach,arm span,73.8,273.6,180.0
+standing_reach_003,standing_reach,push up,67.86,135.43,150.0
+standing_reach_004,standing_reach,push up,58.0,87.0,150.0
+standing_reach_005,standing_reach,arm span,35.67,132.23999999999998,180.0
+standing_reach_006,standing_reach,arm span,35.67,132.23999999999998,150.0
+standing_reach_007,standing_reach,explosive push up,36.9,136.79999999999998,180.0
+standing_reach_008,standing_reach,arm span,36.9,136.79999999999998,180.0
+standing_reach_009,standing_reach,push up,60.0,90.0,180.0
+standing_reach_010,standing_reach,arm span,36.9,136.79999999999998,180.0
+standing_reach_011,standing_reach,arm span,36.9,136.79999999999998,150.0
+standing_reach_012,standing_reach,push up,36.9,136.79999999999998,180.0
+standing_reach_013,standing_reach,explosive push up,36.9,136.79999999999998,180.0
+standing_reach_014,standing_reach,push up,36.9,136.79999999999998,180.0
+standing_reach_015,standing_reach,explosive push up,36.9,136.79999999999998,100.0
+standing_reach_016,standing_reach,push up,60.0,90.0,150.0
+standing_reach_017,standing_reach,explosive push up,36.9,136.79999999999998,180.0
+standing_reach_018,standing_reach,arm span,36.9,136.79999999999998,180.0
+standing_reach_019,standing_reach,push up,36.9,136.79999999999998,180.0
+standing_reach_020,standing_reach,push up,36.9,136.79999999999998,150.0
+standing_reach_021,standing_reach,standing reach,36.9,136.79999999999998,180.0
+standing_reach_022,standing_reach,arm span,36.9,136.79999999999998,150.0
+standing_reach_023,standing_reach,push up,70.19999999999999,140.1,180.0
+standing_reach_024,standing_reach,arm span,36.9,136.79999999999998,150.0
+standing_reach_025,standing_reach,arm span,36.9,136.79999999999998,180.0
+standing_reach_026,standing_reach,lateral hop,36.9,136.79999999999998,180.0
+standing_reach_027,standing_reach,lateral hop,36.9,136.79999999999998,150.0
+standing_reach_028,standing_reach,lateral hop,36.9,136.79999999999998,180.0
+vertical_jump_001,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_002,vertical_jump,push up,67.86,132.23999999999998,12.3
+vertical_jump_003,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_004,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_005,vertical_jump,push up,70.19999999999999,136.79999999999998,12.3
+vertical_jump_006,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_007,vertical_jump,broad jump,0.0,29.0,12.3
+vertical_jump_008,vertical_jump,explosive push up,35.67,132.23999999999998,12.3
+vertical_jump_009,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_010,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_011,vertical_jump,broad jump,0.0,30.0,12.3
+vertical_jump_012,vertical_jump,lunge,35.67,132.23999999999998,12.3
+vertical_jump_013,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_014,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_015,vertical_jump,lunge,36.9,136.79999999999998,12.3
+vertical_jump_016,vertical_jump,lateral hop,36.9,103.5,12.3
+vertical_jump_017,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_018,vertical_jump,broad jump,36.9,136.79999999999998,12.3
+vertical_jump_019,vertical_jump,broad jump,0.0,59.0,12.3
+vertical_jump_020,vertical_jump,broad jump,0.0,59.0,12.3
+vertical_jump_021,vertical_jump,lateral hop,72.57,269.04,12.3
+vertical_jump_022,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_023,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_024,vertical_jump,lateral hop,30.0,90.0,12.3
+vertical_jump_025,vertical_jump,broad jump,0.0,29.0,12.3
+vertical_jump_026,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_027,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_028,vertical_jump,broad jump,0.0,30.0,12.3
+vertical_jump_029,vertical_jump,lunge,35.67,132.23999999999998,12.3
+vertical_jump_030,vertical_jump,broad jump,73.8,273.6,12.3
+vertical_jump_031,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_032,vertical_jump,push up,35.67,132.23999999999998,12.3
+vertical_jump_033,vertical_jump,explosive push up,35.67,132.23999999999998,12.3
+vertical_jump_034,vertical_jump,broad jump,0.0,29.0,12.3
+vertical_jump_035,vertical_jump,lateral hop,35.67,132.23999999999998,12.3
+vertical_jump_036,vertical_jump,broad jump,0.0,29.0,12.3
+vertical_jump_037,vertical_jump,broad jump,0.0,30.0,12.3
+vertical_jump_038,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_039,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_040,vertical_jump,explosive push up,35.67,132.23999999999998,12.3
+vertical_jump_041,vertical_jump,lateral hop,30.0,90.0,12.3
+vertical_jump_042,vertical_jump,push up,70.19999999999999,140.1,12.3
+vertical_jump_043,vertical_jump,push up,70.19999999999999,136.79999999999998,12.3
+vertical_jump_044,vertical_jump,single leg stand,35.67,132.23999999999998,12.3
+vertical_jump_045,vertical_jump,single leg stand,35.67,132.23999999999998,12.3
+vertical_jump_046,vertical_jump,explosive push up,72.57,269.04,12.3
+vertical_jump_047,vertical_jump,explosive push up,72.57,269.04,12.3
+vertical_jump_048,vertical_jump,explosive push up,72.57,269.04,12.3
+vertical_jump_049,vertical_jump,explosive push up,72.57,269.04,12.3
+vertical_jump_050,vertical_jump,broad jump,0.0,59.0,12.3
+vertical_jump_051,vertical_jump,broad jump,0.0,59.0,12.3
+vertical_jump_052,vertical_jump,lateral hop,72.57,269.04,12.3
+vertical_jump_053,vertical_jump,lateral hop,72.57,269.04,12.3
+vertical_jump_054,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_055,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_056,vertical_jump,push up,70.19999999999999,136.79999999999998,12.3
+vertical_jump_057,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_058,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_059,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_060,vertical_jump,explosive push up,35.67,132.23999999999998,12.3
+vertical_jump_061,vertical_jump,explosive push up,35.67,132.23999999999998,12.3
+vertical_jump_062,vertical_jump,lunge,35.67,132.23999999999998,12.3
+vertical_jump_063,vertical_jump,lateral hop,35.67,132.23999999999998,12.3
+vertical_jump_064,vertical_jump,push up,67.86,132.23999999999998,12.3
+vertical_jump_065,vertical_jump,push up,70.19999999999999,110.1,12.3
+vertical_jump_066,vertical_jump,push up,60.0,90.0,12.3
+vertical_jump_067,vertical_jump,push up,36.9,136.79999999999998,12.3
+vertical_jump_068,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_069,vertical_jump,push up,36.9,136.79999999999998,12.3
+vertical_jump_070,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_071,vertical_jump,lateral hop,35.67,100.05,12.3
+vertical_jump_072,vertical_jump,push up,36.9,136.79999999999998,12.3
+vertical_jump_073,vertical_jump,push up,60.0,90.0,12.3
+vertical_jump_074,vertical_jump,lunge,36.9,136.79999999999998,12.3
+vertical_jump_075,vertical_jump,push up,70.19999999999999,136.79999999999998,12.3
+vertical_jump_076,vertical_jump,push up,70.19999999999999,110.1,12.3
+vertical_jump_077,vertical_jump,push up,36.9,136.79999999999998,12.3
+vertical_jump_078,vertical_jump,push up,60.0,90.0,12.3
+vertical_jump_079,vertical_jump,push up,60.0,90.0,12.3
+vertical_jump_080,vertical_jump,lunge,36.9,136.79999999999998,12.3
+vertical_jump_081,vertical_jump,push up,60.0,90.0,12.3
+vertical_jump_082,vertical_jump,push up,60.0,90.0,12.3
+vertical_jump_083,vertical_jump,push up,48.0,72.0,12.3
+vertical_jump_084,vertical_jump,push up,70.19999999999999,136.79999999999998,12.3
+vertical_jump_085,vertical_jump,push up,70.19999999999999,136.79999999999998,12.3
+vertical_jump_086,vertical_jump,lunge,36.9,136.79999999999998,12.3
+vertical_jump_087,vertical_jump,push up,60.0,90.0,12.3
+vertical_jump_088,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_089,vertical_jump,lateral hop,35.67,132.23999999999998,12.3
+vertical_jump_090,vertical_jump,explosive push up,29.52,109.44,12.3
+vertical_jump_091,vertical_jump,push up,36.9,136.79999999999998,12.3
+vertical_jump_092,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_093,vertical_jump,explosive push up,29.52,109.44,12.3
+vertical_jump_094,vertical_jump,lunge,36.9,136.79999999999998,12.3
+vertical_jump_095,vertical_jump,push up,29.52,109.44,12.3
+vertical_jump_096,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_097,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_098,vertical_jump,explosive push up,29.52,109.44,12.3
+vertical_jump_099,vertical_jump,lateral hop,29.52,109.44,12.3
+vertical_jump_100,vertical_jump,broad jump,0.0,24.0,12.3
+vertical_jump_101,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_102,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_103,vertical_jump,lateral hop,36.9,106.8,12.3
+vertical_jump_104,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_105,vertical_jump,push up,70.19999999999999,136.79999999999998,12.3
+vertical_jump_106,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_107,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_108,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_109,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_110,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_111,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_112,vertical_jump,lunge,30.0,90.0,12.3
+vertical_jump_113,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_114,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_115,vertical_jump,push up,60.0,90.0,12.3
+vertical_jump_116,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_117,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_118,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_119,vertical_jump,push up,70.19999999999999,110.1,12.3
+vertical_jump_120,vertical_jump,explosive push up,70.19999999999999,106.8,12.3
+vertical_jump_121,vertical_jump,lateral hop,36.9,103.5,12.3
+vertical_jump_122,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_123,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_124,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_125,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_126,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_127,vertical_jump,push up,60.0,90.0,12.3
+vertical_jump_128,vertical_jump,lateral hop,36.9,136.79999999999998,12.3
+vertical_jump_129,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_130,vertical_jump,push up,70.19999999999999,110.1,12.3
+vertical_jump_131,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_132,vertical_jump,explosive push up,36.9,136.79999999999998,12.3
+vertical_jump_133,vertical_jump,push up,36.9,136.79999999999998,12.3
+vertical_jump_134,vertical_jump,lateral hop,36.9,103.5,12.3
+vertical_jump_135,vertical_jump,lateral hop,36.9,103.5,12.3
+vertical_jump_136,vertical_jump,explosive push up,36.9,136.79999999999998,12.3

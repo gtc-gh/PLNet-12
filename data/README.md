@@ -58,21 +58,21 @@ The annotations come from a semi-automated, rule-based pipeline with manually la
 
 | Action | #Videos | Avg. length (s) | Measurement | Unit |
 |---|:---:|:---:|---|:---:|
-| Arm Span | 39 | 7.89 | Distance: fingertip to fingertip | cm |
-| Broad Jump | 56 | 7.42 | Displacement: horizontal jump distance | cm |
-| Explosive Push Up | 43 | 15.72 | Displacement: vertical rise of the shoulders | cm |
-| High Knee | 53 | 92.64 | Repetition count | reps |
-| Lateral Hop | 44 | 22.79 | Repetition count | reps |
-| Lunge | 60 | 56.47 | Repetition count | reps |
-| Plank | 41 | 127.15 | Duration of the hold | s |
-| Push Up | 77 | 53.23 | Repetition count | reps |
-| Single Leg Stand | 52 | 51.64 | Duration of the balance | s |
-| Sit to Reach | 30 | 8.27 | Displacement: fingertip beyond the toes (negative if short) | cm |
-| Standing Reach | 28 | 6.50 | Distance: foot to fingertip | cm |
-| Vertical Jump | 136 | 6.97 | Displacement: jump height | cm |
+| Arm Span | 39 | 7.70 | Distance: fingertip to fingertip | cm |
+| Broad Jump | 56 | 7.22 | Displacement: horizontal jump distance | cm |
+| Explosive Push Up | 43 | 15.52 | Displacement: vertical rise of the shoulders | cm |
+| High Knee | 53 | 92.43 | Repetition count | reps |
+| Lateral Hop | 44 | 22.59 | Repetition count | reps |
+| Lunge | 60 | 56.27 | Repetition count | reps |
+| Plank | 41 | 126.95 | Duration of the hold | s |
+| Push Up | 77 | 53.03 | Repetition count | reps |
+| Single Leg Stand | 52 | 51.44 | Duration of the balance | s |
+| Sit to Reach | 30 | 8.07 | Displacement: fingertip beyond the toes (negative if short) | cm |
+| Standing Reach | 28 | 6.31 | Distance: foot to fingertip | cm |
+| Vertical Jump | 136 | 6.67 | Displacement: jump height | cm |
 | **Total** | **659** | | | |
 
-These are the 659 videos with complete temporal annotations used in all experiments of the paper (the paper's Table 1 lists all 701 collected videos). PLNet-12 is an evaluation-only (zero-shot) benchmark, so all videos belong to the `test` split. The second-level phase annotations and the physical literacy scores described in the paper are not part of this release.
+Average lengths are computed from the native videos; Table 5 of the paper measured the 8 FPS re-encoded copies used for VLM inference, which are about 0.2 s longer. These are the 659 videos with complete temporal annotations used in all experiments of the paper (the paper's Table 1 lists all 701 collected videos). PLNet-12 is an evaluation-only (zero-shot) benchmark, so all videos belong to the `test` split. The second-level phase annotations and the physical literacy scores described in the paper are not part of this release.
 
 ## Repository Structure
 
@@ -100,6 +100,8 @@ metadata/
 | `start_sec`, `end_sec` | The same span in seconds |
 | `task`, `value`, `unit` | Measurement task (`distance`, `displacement`, `repetition_count`, `duration`), ground-truth value and unit |
 | `skeleton` | Relative path of the skeleton file |
+
+> **Note.** Seventeen videos have a measurement of 0 (4 Lateral Hop, 4 Push Up, 9 Single Leg Stand); they are kept in the MAE, as in the paper. For two videos (`arm_span_021`, `single_leg_stand_007`) the annotated `end_frame` lies slightly past the last decoded frame; slicing the skeleton arrays clips it automatically.
 
 ### Skeletons
 
