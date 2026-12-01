@@ -1,0 +1,9 @@
+# Zero-shot VLM inference (evaluation/run_qwen.py), tested with transformers 4.51
+-r requirements.txt
+torch>=2.1
+torchvision
+transformers>=4.49
+accelerate
+qwen-vl-utils[decord]>=0.0.8
+# flash-attn            # optional, used in the paper (--attn_implementation flash_attention_2)
+# autoawq               # only for Qwen/Qwen2.5-VL-32B-Instruct-AWQ

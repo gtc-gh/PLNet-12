@@ -1,0 +1,48 @@
+# ==============================================================================
+# Data and media
+# ==============================================================================
+# Skeletons are distributed through Hugging Face (scripts/download_data.py)
+data/skeletons/
+data/.cache/
+# The raw videos are not released: never commit videos or archives
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.gif
+*.zip
+*.tar
+*.tar.gz
+*.npz
+*.jpg
+*.jpeg
+*.png
+*.webp
+# README figures are tracked
+!asset/*.png
+!asset/*.jpg
+
+# ==============================================================================
+# Outputs, checkpoints and logs
+# ==============================================================================
+results/
+logs/
+*.log
+*.pth
+*.safetensors
+
+# ==============================================================================
+# Python / editors
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+.claude/

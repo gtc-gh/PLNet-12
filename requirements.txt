@@ -1,0 +1,5 @@
+# Evaluation, data loading and skeleton visualization
+numpy>=1.23
+pandas>=1.5
+opencv-python>=4.8
+huggingface_hub>=0.30
