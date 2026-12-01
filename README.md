@@ -330,5 +330,3 @@ This research is supported by the Advanced Queensland Industry Research Project.
 
 * **Code**: released under the [Apache License 2.0](LICENSE). Copyright 2025–2026 Tianchen Guo (see [NOTICE](NOTICE)).
 * **Annotations, skeletons and archived predictions**: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), for non-commercial research use only.
-
-PLNet-12 shows real people. It must not be used to identify, re-identify or profile individuals, or for surveillance.

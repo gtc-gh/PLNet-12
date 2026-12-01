@@ -27,14 +27,12 @@ configs:
         path: annotations/plnet12.csv
 # The fields below only take effect if "Access requests" (gated access) is enabled in the dataset settings.
 extra_gated_prompt: >-
-  PLNet-12 is released for non-commercial research only. The skeletons are derived from videos of real
-  participants. By requesting access, you agree to use PLNet-12 only for non-commercial research and not to
-  use it to identify, re-identify or profile individuals, or for surveillance.
+  PLNet-12 is released for non-commercial research only. By requesting access, you agree to use PLNet-12
+  only for non-commercial research.
 extra_gated_fields:
   Name: text
   Affiliation: text
   I agree to use this dataset for non-commercial research only: checkbox
-  I will not use this dataset to identify or re-identify individuals, or for surveillance: checkbox
 ---
 
 # PLNet-12
@@ -166,4 +164,4 @@ print(row.action_label, row.value, row.unit, kpts.shape)
 
 ## License
 
-The annotations, skeletons and archived predictions are released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) for non-commercial research use only. PLNet-12 must not be used to identify, re-identify or profile individuals, or for surveillance. The code is released under the Apache License 2.0 on [GitHub](https://github.com/gtc-gh/PLNet-12).
+The annotations, skeletons and archived predictions are released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) for non-commercial research use only. The code is released under the Apache License 2.0 on [GitHub](https://github.com/gtc-gh/PLNet-12).
