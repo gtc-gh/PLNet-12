@@ -41,7 +41,7 @@ extra_gated_fields:
 
 [🌐 Project Page](https://gtc-gh.github.io/PLNet-12/) · [💻 Code](https://github.com/gtc-gh/PLNet-12) · [📄 Paper](https://doi.org/10.1007/978-981-95-4972-6_19)
 
-![PLNet-12 dataset construction pipeline](https://huggingface.co/datasets/gtc-hf/PLNet-12/resolve/main/assets/pipeline.png)
+![PLNet-12 dataset construction pipeline](https://gtc-gh.github.io/PLNet-12/static/images/pipeline.webp)
 
 PLNet-12 is a video benchmark of **12 fundamental movement skills** (Arm Span, Broad Jump, Explosive Push Up, High Knee, Lateral Hop, Lunge, Plank, Push Up, Single Leg Stand, Sit to Reach, Standing Reach, Vertical Jump) for physical literacy analysis. The videos show ordinary participants of different age groups, recorded indoors and outdoors with hand-held mobile devices. Every video is annotated with
 
