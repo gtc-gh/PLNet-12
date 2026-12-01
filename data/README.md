@@ -149,15 +149,15 @@ print(row.action_label, row.value, row.unit, kpts.shape)
 ## Citation
 
 ```bibtex
-@inproceedings{guo2026plnet12,
-  title     = {PLNet-12: A Vision-Language Benchmark for Zero-Shot Physical Literacy Analysis Across 12 Fundamental Movements},
+@inproceedings{guo2025plnet,
+  title     = {{PLNet-12}: A Vision-Language Benchmark for Zero-Shot Physical Literacy Analysis Across 12 Fundamental Movements},
   author    = {Guo, Tianchen and Logan, Peter Anthony and Wackwitz, Thomas and Martin, David},
-  booktitle = {AI 2025: Advances in Artificial Intelligence},
+  booktitle = {Australasian Joint Conference on Artificial Intelligence},
   series    = {Lecture Notes in Computer Science},
   volume    = {16371},
   pages     = {242--254},
-  publisher = {Springer Nature Singapore},
-  year      = {2026},
+  year      = {2025},
+  publisher = {Springer},
   doi       = {10.1007/978-981-95-4972-6_19}
 }
 ```
